@@ -36,3 +36,8 @@
   font-weight: bold;
   color: green;
 }
+/*discount notice - adjacent sibling combinator*/
+h3 + p {
+    color: red;
+    font-style: italic;
+}
