@@ -46,3 +46,7 @@ button:hover {
     color: white;
     cursor: pointer;
 }
+/*highlight even rows in feature list*/
+.features li:nth-child(even) {
+    background-color: cadetblue;
+}
