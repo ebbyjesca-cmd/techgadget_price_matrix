@@ -15,5 +15,15 @@
     justify-content: center;
     background: #f4f4f4;
 }
-
+/*grid layout*/
+.grid {
+    display: flex;
+    grid: 0%;
+}
+.grid article {
+    width: 49%;
+    padding: 1.5em;
+    margin-bottom: 2em;
+    border: 1px;
+}
 
