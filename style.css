@@ -2,3 +2,18 @@
 *{
     box-sizing: border-box;
 }
+/* container with rem */
+.container {
+    max-width: 70rem;
+    margin: 0 auto;
+}
+/*hero with vh*/ 
+.hero{
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f4f4;
+}
+
+
