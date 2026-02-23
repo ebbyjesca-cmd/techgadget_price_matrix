@@ -50,3 +50,10 @@ button:hover {
 .features li:nth-child(even) {
     background-color: cadetblue;
 }
+/*nested link - descendant combinator footer*/
+footer a {
+  display: flex;
+  margin: 0.5em;
+  color: blue;
+  text-decoration: none;
+}
