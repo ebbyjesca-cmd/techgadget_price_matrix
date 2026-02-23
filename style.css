@@ -13,7 +13,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #f4f4f4;
 }
 /*grid layout*/
 .grid {
@@ -40,4 +39,10 @@
 h3 + p {
     color: red;
     font-style: italic;
+}
+/*Hover state*/
+button:hover {
+    background-color: cadetblue;
+    color: white;
+    cursor: pointer;
 }
